@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto&display=swap');
+
+body {
+  background-color: #FFB6C1;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  padding: 30px;
+}
+
+.caja {
+  background-color: white;
+  color: #5A3F3F;
+  border: 1.5px solid #F4A5A5;
+  border-radius: 12px;
+  padding: 30px;
+  width: 80%;
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: left;
+  font-size: 25px;
+  line-height: 1;
+  box-shadow: 1 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Great Vibes', cursive; /* Fuente manuscrita */
+  background-image: linear-gradient(to bottom, #ffffff 1%, #fff5f7 100%);
+}
+.caja{
+  animation: aparecer 1.5s ease;}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Opcional: primera letra decorativa */
+.caja::first-letter {
+  font-size: 4em;
+  font-weight: bold;
+  color: #D48A6A;
+}
+
